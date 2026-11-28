@@ -3,4 +3,8 @@
     @supports (backdrop-filter: blur(2px)) {
         backdrop-filter: blur(2px);
     }
+
+    @media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+        backdrop-filter: none;
+    }
 }

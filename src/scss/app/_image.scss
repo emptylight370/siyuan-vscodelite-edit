@@ -11,4 +11,8 @@
 .viewer-container.viewer-backdrop.viewer-fixed {
     background-color: color-mix(in srgb, var(--b3-theme-background) 80%, transparent);
     @include global.lite-backdrop;
+
+    @media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+        background-color: var(--b3-theme-background);
+    }
 }
