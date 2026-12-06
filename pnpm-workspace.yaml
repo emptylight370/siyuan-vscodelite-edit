@@ -2,6 +2,5 @@ allowBuilds:
   "@parcel/watcher": true
   esbuild: true
 overrides:
-  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
-  glob@>=13.0.5 <=14.0.5: ^14.0.6
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
 pmOnFail: ignore
