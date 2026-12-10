@@ -1,3 +1,23 @@
+## [3.2.2](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.1...3.2.2) (2026-12-10)
+
+### ✨ Features | 功能
+
+- 优化主题模糊样式 ([02de8e2](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/02de8e22e3f0313ee4557571cbea26d3fb1fb1e6))
+
+### 🐛 Bug Fixes | 问题修复
+
+- 无效样式声明 ([783714a](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/783714aaeedbbaa85a7179178eeb662bcbf64c1f))
+- **(audit)** update dependencies to fix audit problem ([63b0dad](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/63b0dadc3fb7fcf2283e01adf89a1862425ce5d2))
+
+### ⚡ Performance | 性能优化
+
+- 标题图标样式改成SCSS展开 ([f3ae0cf](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/f3ae0cfcbc4fce48e055aeac7f668401733d5110))
+- 适配透明磨砂效果降级策略 ([4af97c7](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/4af97c737de0133c2e3de8c9c9bfd88a9e865923))
+
+### 🛠️ Build system | 构建系统
+
+- 重新生成pnpm锁文件，移除版本锁定 ([985d1ff](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/985d1ff5846b28b0067626409bc404f00786d46e))
+
 ## [3.2.1](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.0...3.2.1) (2026-11-24)
 
 ### ✨ Features | 功能
