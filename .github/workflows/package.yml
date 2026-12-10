@@ -22,7 +22,7 @@ jobs:
           fetch-tags: true
 
       - name: Get current version
-        uses: emptylight370/jq-action@d3ea3c0c3449b4a3687c65ec46a3e23f801e4137 # v2.0.0
+        uses: emptylight370/jq-action@d535eb33857532b589db596de981e32efa82c025 # v2.0.1
         id: version
         with:
           data: theme.json
