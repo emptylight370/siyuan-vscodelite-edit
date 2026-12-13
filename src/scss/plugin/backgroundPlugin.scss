@@ -319,6 +319,8 @@ body.bgenable {
 
     // 新默认主题设置面板背景色
     .config__panel,
+    // 设置面板的左半边部分
+    .config__panel > .config__side,
     // 设置面板的右半边部分
     // 对此应用 backdrop-filter 会导致弹窗错位
     .config__tab-wrap,

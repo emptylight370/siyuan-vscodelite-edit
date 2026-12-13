@@ -1,5 +1,10 @@
 # ChangeLog
 
+## 3.2.3
+
+- 优化背景图片插件适配
+- Improve background cover plugin adaption
+
 ## 3.2.2
 
 - 优化主题模糊样式
