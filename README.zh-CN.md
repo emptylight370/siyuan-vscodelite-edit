@@ -94,7 +94,7 @@
 
 <details>
 <summary>如果你想看，这里是和替换背景图片插件一起使用的效果</summary>
-<img src="resources/readme_background_plugin.webp" alt="readme_background_plugin" />
+<img src="resources/readme_background_plugin.jpg" alt="readme_background_plugin" />
 </details>
 
 ## 代码片段

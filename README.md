@@ -94,7 +94,7 @@ Currently adapted plugins are:
 
 <details>
 <summary>In case of you want to know, this is the screenshot about using with Background Cover plugin</summary>
-<img src="resources/readme_background_plugin.webp" alt="readme_background_plugin" />
+<img src="resources/readme_background_plugin.jpg" alt="readme_background_plugin" />
 </details>
 
 ## Snippests
