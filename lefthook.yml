@@ -23,6 +23,8 @@ pre-commit:
         - "*.md"
         - "*.json"
         - "src/*"
+        - "*.{yml,yaml}"
+        - "*.{js,ts,mjs,cjs,mts,cts}"
       fail_text: "请检查prettier安装状态，运行mise install安装依赖"
 
     - name: Lint Sass code
