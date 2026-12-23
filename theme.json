@@ -15,7 +15,7 @@
   "readme": {
     "default": "README.md",
     "zh-CN": "README.zh-CN.md",
-    "zh-TW": "README.zh-CN.md"
+    "zh-TW": "README.zh-TW.md"
   },
   "icon": "icon.png",
   "preview": "preview.png",
