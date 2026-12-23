@@ -3,7 +3,9 @@
 ## 3.2.3
 
 - 优化背景图片插件适配
+- 支持增大底部悬浮提示间距，避免光标遮挡（设置中启用）
 - Improve background cover plugin adaption
+- Support increasing the gap of bottom tooltip to avoid cursor occlusion(enable in settings)
 
 ## 3.2.2
 

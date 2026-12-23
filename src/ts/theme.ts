@@ -233,6 +233,9 @@ function addImports(table: HTMLLinkElement, labels: SettingPanelId[]) {
             case "doubleTabbar":
                 if (!isMobile && !isExportPDF) rulesToInsert.push("@import url(sub/plugin/doubleTabbar.css);");
                 break;
+            case "tooltipBottom":
+                if (!isExportPDF) rulesToInsert.push("@import url(sub/plugin/tooltipBottom.css);");
+                break;
             case "tag":
                 rulesToInsert.push("@import url(sub/block/tag.css);");
                 break;

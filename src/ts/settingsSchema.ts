@@ -101,6 +101,8 @@ export const settingsSchema = [
     { key: "mathPanel", group: "plugins", default: false, label: "mathitem", desc: "mathdesc" },
     // 双标签页
     { key: "doubleTabbar", group: "plugins", default: false, label: "doubleTabbaritem", desc: "doubleTabbardesc" },
+    // 增大底部悬浮提示间隔
+    { key: "tooltipBottom", group: "plugins", default: false, label: "tooltipBottomitem", desc: "tooltipBottomdesc" },
 ] as const satisfies readonly SettingSchemaEntry[];
 
 /**

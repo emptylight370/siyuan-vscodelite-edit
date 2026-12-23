@@ -46,6 +46,8 @@ export interface ThemeConfig {
         backgroundCoverMobile: boolean;
         /** 双标签页 */
         doubleTabbar: boolean;
+        /** 增大底部悬浮提示间隔 */
+        tooltipBottom: boolean;
     };
 }
 
@@ -160,6 +162,10 @@ export interface vscMessage {
     titleIconDesc: LocalizedMessage;
     /** 多栏斜杠菜单选项 */
     slashMenuitem: LocalizedMessage;
+    /** 增大底部悬浮提示间隔选项 */
+    tooltipBottomitem: LocalizedMessage;
+    /** 增大底部悬浮提示间隔描述文本 */
+    tooltipBottomdesc: LocalizedMessage;
 }
 
 /** 计时器接口 */

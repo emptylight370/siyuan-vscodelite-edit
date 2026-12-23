@@ -34,6 +34,7 @@ Instruction for config：[GitHub](https://github.com/emptylight370/siyuan-vscode
 - Adjust highlight mark style
 - Double tab bar, can display pinned tab in single line
 - Typewriter mode, center the block where the cursor is located
+- Support increasing the gap of bottom tooltip to avoid cursor occlusion(enable in settings, requires SiYuan 3.9.1 or later)
 
 # Configure
 
@@ -48,6 +49,7 @@ Limited by the configuration loading method, updated configurations for new vers
 
 - v3.2.3
   - Improve background cover plugin adaption
+  - Support increasing the gap of bottom tooltip to avoid cursor occlusion(enable in settings)
 - v3.2.2
   - Improve theme blur style
 - v3.2.1

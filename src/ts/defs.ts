@@ -13,7 +13,7 @@ export async function loadGlobalVars() {
      * @version 3.2.2
      */
     globalThis.vscDefaultConf = {
-        version: 16,
+        version: 17,
         lastSeen: "3.2.2",
         // 由 settingsSchema 自动聚合默认配置
         theme: Object.fromEntries(
@@ -206,6 +206,14 @@ export async function loadGlobalVars() {
         doubleTabbarMessage: {
             "zh-CN": "VSCE:点击暂时不能改变标签页，请手动点击原标签页",
             en: "VSCE:Can't change tab while clicking now, click original tab manually please",
+        },
+        tooltipBottomitem: {
+            "zh-CN": "增大底部悬浮提示间隔",
+            en: "Increase the bottom tooltip gap",
+        },
+        tooltipBottomdesc: {
+            "zh-CN": "避免大鼠标指针遮挡底部提示，需要思源3.9.1版本以上生效",
+            en: "Avoid the large mouse cursor blocking the bottom tooltip. Requires SiYuan 3.9.1 or later",
         },
         tagitem: {
             "zh-CN": "块内标签样式",
