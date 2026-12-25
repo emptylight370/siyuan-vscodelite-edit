@@ -1,3 +1,15 @@
+## [3.2.3](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.2...3.2.3) (2026-12-25)
+
+### ✨ Features | 功能
+
+- 适配3.9.1设置面板左侧背景 ([0174185](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/017418512d627ad7c0d96217d56815536cad5c0b))
+- 支持增大底部悬浮提示间距 ([ed77b9a](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/ed77b9a7a993159084c35a977c2174787e0ea9db))
+
+### 📄 Documentation | 文档
+
+- 更新主题预览图 ([c333874](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/c3338743b234f09b1e8d8b9c17cf3a78aa032d04))
+- 添加繁体中文翻译 ([863c730](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/863c730ca455e337872be64ff04f65f27b8e1d08))
+
 ## [3.2.2](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.1...3.2.2) (2026-12-10)
 
 ### ✨ Features | 功能
