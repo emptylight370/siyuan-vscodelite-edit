@@ -54,9 +54,13 @@
 
 @mixin fileTreeIndent {
     ul.b3-list--background {
-        // 思源3.8.10
+        // 思源 3.8.10+：缩进由 --file-tree-offset（depth * indent）派生，
+        // 容器查询里 offset 带窄面板封顶 min(..., 100cqi - 174px)，会让深层级压缩；
+        // 仿官方覆写方案（ld246.com/article/1798348400734）重定义 offset 去掉封顶，
+        // 保证任意面板宽度下每级固定 10px。
         .file-tree__row {
             --file-tree-indent: 10px;
+            --file-tree-offset: calc(var(--file-tree-depth) * var(--file-tree-indent));
             // --file-tree-toggle-padding: 0px;
         }
     }

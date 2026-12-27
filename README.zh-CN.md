@@ -47,14 +47,13 @@
 > 完整更新日志查看[changelog](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/changelog.md)  
 > 提交历史日志查看[whatschange](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/whatschange.md)
 
+- v3.2.4
+  - 适配思源 3.9.1 文档树缩进改动，窄面板下保持每级固定缩进
 - v3.2.3
   - 优化背景图片插件适配
   - 支持增大底部悬浮提示间距，避免光标遮挡（设置中启用）
 - v3.2.2
   - 优化主题模糊样式
-- v3.2.1
-  - 优化背景图片插件适配
-  - 修复主菜单样式
 
 # 特殊适配
 

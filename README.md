@@ -47,14 +47,13 @@ Limited by the configuration loading method, updated configurations for new vers
 > Full changelog view [ChangeLog](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/changelog.md)  
 > Commit history view [whatschange](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/whatschange.md)
 
+- v3.2.4
+  - Adapt to SiYuan 3.9.1 document tree indent changes, keep fixed indent per level in narrow panels
 - v3.2.3
   - Improve background cover plugin adaption
   - Support increasing the gap of bottom tooltip to avoid cursor occlusion(enable in settings)
 - v3.2.2
   - Improve theme blur style
-- v3.2.1
-  - Improve background color plugin adaption
-  - Fix main menu style
 
 # Special fitness
 

@@ -1,5 +1,10 @@
 # ChangeLog
 
+## 3.2.4
+
+- 适配思源 3.9.1 文档树缩进改动，窄面板下保持每级固定缩进
+- Adapt to SiYuan 3.9.1 document tree indent changes, keep fixed indent per level in narrow panels
+
 ## 3.2.3
 
 - 优化背景图片插件适配
