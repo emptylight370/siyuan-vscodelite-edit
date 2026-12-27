@@ -4,11 +4,11 @@
 
     .protyle-wysiwyg__embed {
         /* 嵌入块的高度限制 */
-        max-height: 70vh;
-        overflow-y: auto;
-        display: flex;
-        flex-direction: column;
-        flex: 1;
+        // max-height: 70vh;
+        // overflow-y: auto;
+        // display: flex;
+        // flex-direction: column;
+        // flex: 1;
 
         > div[data-node-index] {
             /* 去除嵌入块的横向滚动条 */

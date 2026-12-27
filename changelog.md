@@ -1,5 +1,10 @@
 # ChangeLog
 
+## 3.2.5
+
+- 嵌入块高度限制已失效，暂时考虑移除原有限制代码，保留全高
+- Embedded block height limit is invalid, temporarily consider to remove the original limit code, keep full height
+
 ## 3.2.4
 
 - 适配思源 3.9.1 文档树缩进改动，窄面板下保持每级固定缩进

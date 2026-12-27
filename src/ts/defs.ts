@@ -27,7 +27,7 @@ export async function loadGlobalVars() {
     /**
      * ! 默认消息本地化
      * @since 1.3.3
-     * @version 3.1.4
+     * @version 3.2.5
      */
     globalThis.vscMessage = {
         language: {
@@ -136,8 +136,8 @@ export async function loadGlobalVars() {
             en: "embedded block style",
         },
         emdesc: {
-            "zh-CN": "限制嵌入块高度",
-            en: "Limit the height of embedded block",
+            "zh-CN": "限制嵌入块高度暂已失效，仅优化显示效果",
+            en: "Limit the height of embedded block is temporarily invalid, only optimize the display effect",
         },
         tititem: {
             "zh-CN": "标题块样式",
