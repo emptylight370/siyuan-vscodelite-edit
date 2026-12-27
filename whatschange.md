@@ -1,3 +1,9 @@
+## [3.2.4](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.3...3.2.4) (2026-12-27)
+
+### ✨ Features | 功能
+
+- 适配3.9.1版本文档树改动 ([51a57cc](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/51a57cc0cf3b130a4edf241ad3c04fa3b4898afb))
+
 ## [3.2.3](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.2...3.2.3) (2026-12-25)
 
 ### ✨ Features | 功能
