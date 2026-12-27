@@ -42,6 +42,53 @@ checksum = "sha256:6ece2112b3f4af462190ecbea4aeb1315fff6af415629b597f84319073c31
 url = "https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/orhun/git-cliff/releases/assets/573487227"
 
+[[tools."github:88250/ld246-cli"]]
+version = "0.4.0"
+backend = "github:88250/ld246-cli"
+specifiers = ["latest"]
+
+[tools."github:88250/ld246-cli"."platforms.linux-arm64"]
+checksum = "sha256:4dea714c7e538b2177431b66570e66db649ce92bb7f779d570c0f7975d1818ea"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972480"
+
+[tools."github:88250/ld246-cli"."platforms.linux-arm64-musl"]
+checksum = "sha256:4dea714c7e538b2177431b66570e66db649ce92bb7f779d570c0f7975d1818ea"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972480"
+
+[tools."github:88250/ld246-cli"."platforms.linux-x64"]
+checksum = "sha256:8907814b6bcf821fb0a365315e75edb64264f79fa18d27bd9f101d2c98a6c3bd"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972487"
+
+[tools."github:88250/ld246-cli"."platforms.linux-x64-musl"]
+checksum = "sha256:8907814b6bcf821fb0a365315e75edb64264f79fa18d27bd9f101d2c98a6c3bd"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972487"
+
+[tools."github:88250/ld246-cli"."platforms.macos-arm64"]
+checksum = "sha256:f9cee34e203e6730a0f354995985c41184ccbba6db563b5ba1adb0e5f2e01006"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972483"
+
+[tools."github:88250/ld246-cli"."platforms.macos-x64"]
+checksum = "sha256:438c96bebcfc9dbb466829f97d7b80c33f9ea4d64688a163074b7e8a925f3eb3"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-darwin-amd64.tar.gz"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972478"
+
+[tools."github:88250/ld246-cli"."platforms.windows-x64"]
+checksum = "sha256:f45f4a46da6aee8d4cae2203cd8351fd9d04e1b2363c154fda6e39ac4b396396"
+checksum_source = "mise-versions"
+url = "https://github.com/88250/ld246-cli/releases/download/v0.4.0/ld246-windows-amd64.zip"
+url_api = "https://api.github.com/repos/88250/ld246-cli/releases/assets/900972479"
+
 [[tools.lefthook]]
 version = "2.3.3"
 backend = "aqua:evilmartians/lefthook"
@@ -123,50 +170,50 @@ checksum = "sha256:d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37d
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip"
 
 [[tools.pnpm]]
-version = "12.30.1"
+version = "12.31.0"
 backend = "aqua:pnpm/pnpm"
 specifiers = ["latest"]
 
 [tools.pnpm."platforms.linux-arm64"]
-checksum = "sha256:678a1e17b3c7e2c47222b6b0c64e461bac9aa5a392c093fe86842591a9c48322"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790867"
+checksum = "sha256:5bc2b54b4840527a9490445953c73c15613042f90a17a046aa80d01ea7677327"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693180"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-arm64-musl"]
-checksum = "sha256:b9fb727a2d2c80d114a078b6d9af53b64c789eced10dd948e632128b173cc95b"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790873"
+checksum = "sha256:b71e52db149246935997b4e1349005d4ce321bfc98d42a5de634f7a74b2a364b"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693181"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64"]
-checksum = "sha256:49bb526fbc273538be733746d044ac016f20b12c74bf57dd35f5296c433ca2c2"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790856"
+checksum = "sha256:d944b01e5fd762fef32b70e8ffcfbf52ff59d3c4d68f3c0b0122a4d24ca07c6a"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693412"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64-musl"]
-checksum = "sha256:c59267a416546864ad3a7b9497c3d5b012114a7e944570524b15f71a407bd6ff"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790863"
+checksum = "sha256:49c664edfd7c730ef41d70013c70474a852a599e2004cdcc4209a65fda3b3fe4"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693284"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:b122680cd2a0c6278567d03318348d4bc7236f59d51b4e875ee433386a6df747"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790862"
+checksum = "sha256:c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693178"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-x64"]
-checksum = "sha256:5b56f33892e5d6434375d93cab0b010333f169f4379605541867fcaafb79240c"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790857"
+checksum = "sha256:5d79d902e4c188b9ad5aec43287bb732681180c3c2a12ef962ca98d1a9d99698"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693183"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.windows-x64"]
-checksum = "sha256:90e7697be80a6ccc0d34cdd5cf69594060979a920553e4e0f8459edb44cd05ac"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790860"
+checksum = "sha256:2ea653d3624705a915eb0e3b142909c54fd0fd49ab0398e3e5fff78f464bff31"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-win32-x64.zip"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693541"
 provenance = "github-attestations"
 
 [[tools.prettier]]

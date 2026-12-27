@@ -1,5 +1,6 @@
 [tools]
 git-cliff = "latest"
+"github:88250/ld246-cli" = "latest"
 lefthook = "latest"
 node = "26"
 pnpm = "latest"

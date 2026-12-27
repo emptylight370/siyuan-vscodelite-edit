@@ -1,3 +1,4 @@
 .mise/locks/*
 .mise/locks-local/*
 **/skills/*
+/pnpm-lock.yaml
