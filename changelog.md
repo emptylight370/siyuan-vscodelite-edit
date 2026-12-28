@@ -3,7 +3,9 @@
 ## 3.2.5
 
 - 嵌入块高度限制已失效，暂时考虑移除原有限制代码，保留全高
+- 优化背景图片插件适配
 - Embedded block height limit is invalid, temporarily consider to remove the original limit code, keep full height
+- Improve background cover plugin adaption
 
 ## 3.2.4
 

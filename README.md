@@ -48,6 +48,7 @@ Limited by the configuration loading method, updated configurations for new vers
 
 - v3.2.5
   - Embedded block height limit is invalid, temporarily removed
+  - Improve background cover plugin adaption
 - v3.2.4
   - Adapt to SiYuan 3.9.1 document tree indent changes, keep fixed indent per level in narrow panels
 - v3.2.3

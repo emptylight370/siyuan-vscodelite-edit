@@ -37,4 +37,8 @@
             }
         }
     }
+
+    .av[data-av-type="chart"] & {
+        @extend %database-basic;
+    }
 }
