@@ -47,13 +47,14 @@
 > 完整更新日誌請見[changelog](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/changelog.md)  
 > 提交歷史日誌請見[whatschange](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/whatschange.md)
 
+- v3.2.5
+  - 嵌入塊高度限制已失效，暫時移除
+  - 改進背景圖片外掛適配
 - v3.2.4
   - 適應思源 3.9.1 文件樹縮排改動，窄面板下保持每級固定縮排
 - v3.2.3
   - 改進背景圖片外掛適配
   - 支援增大底部懸浮提示間距，避免游標遮擋（於設定中啟用）
-- v3.2.2
-  - 改進主題模糊樣式
 
 # 特殊適配
 
