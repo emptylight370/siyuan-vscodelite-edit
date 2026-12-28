@@ -1,3 +1,17 @@
+## [3.2.5](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.4...3.2.5) (2026-12-28)
+
+### ✨ Features | 功能
+
+- 数据库图表视图适配背景图片插件 ([0e4e88c](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/0e4e88c73ee430c88fb2b3fa4c7144db723a537f))
+
+### 📄 Documentation | 文档
+
+- update development instructions and changelog ([f77344f](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/f77344fe8d9d3d214a2d62356056e4b2fb76cc9c))
+
+### ⏪ Reverts | 回退
+
+- 限制嵌入块高度暂时失效，先禁用 ([4d54a79](https://github.com/emptylight370/siyuan-vscodelite-edit/commit/4d54a7900b5da62fc4ffcaac49b13dbde34613f2))
+
 ## [3.2.4](https://github.com/emptylight370/siyuan-vscodelite-edit/compare/3.2.3...3.2.4) (2026-12-27)
 
 ### ✨ Features | 功能
