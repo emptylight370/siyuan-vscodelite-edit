@@ -5,6 +5,7 @@
     padding: 1px 3px;
     font-size: 90%;
 
+    // 思源3.9.2增加自带#标识，可以移除
     &::before {
         content: "#";
     }
