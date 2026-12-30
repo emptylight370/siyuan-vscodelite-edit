@@ -46,14 +46,13 @@
 > 完整更新日志查看[changelog](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/changelog.md)  
 > 提交历史日志查看[whatschange](https://github.com/emptylight370/siyuan-vscodelite-edit/blob/scss/whatschange.md)
 
+- v3.2.6
+  - 修复导出图片时标题图标错误(#48 thanks @dubstefu)
 - v3.2.5
   - 嵌入块高度限制已失效，暂时移除
   - 优化背景图片插件适配
 - v3.2.4
   - 适配思源 3.9.1 文档树缩进改动，窄面板下保持每级固定缩进
-- v3.2.3
-  - 优化背景图片插件适配
-  - 支持增大底部悬浮提示间距，避免光标遮挡（设置中启用）
 
 # 特殊适配
 

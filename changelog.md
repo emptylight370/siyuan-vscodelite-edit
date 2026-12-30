@@ -1,5 +1,10 @@
 # ChangeLog
 
+## 3.2.6
+
+- 修复导出图片时标题图标错误(#48 thanks @dubstefu)
+- Fix heading icon error when exporting image(#48 thanks @dubstefu)
+
 ## 3.2.5
 
 - 嵌入块高度限制已失效，暂时考虑移除原有限制代码，保留全高
