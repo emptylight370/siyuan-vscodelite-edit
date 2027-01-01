@@ -3,7 +3,9 @@
 ## 3.2.6
 
 - 修复导出图片时标题图标错误(#48 thanks @dubstefu)
+- 优化集市样式
 - Fix heading icon error when exporting image(#48 thanks @dubstefu)
+- Improve bazaar style
 
 ## 3.2.5
 

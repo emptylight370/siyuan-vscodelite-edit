@@ -48,6 +48,7 @@ Limited by the configuration loading method, updated configurations for new vers
 
 - v3.2.6
   - Fix heading icon error when exporting image(#48 thanks @dubstefu)
+  - Improve bazaar style
 - v3.2.5
   - Embedded block height limit is invalid, temporarily removed
   - Improve background cover plugin adaption
