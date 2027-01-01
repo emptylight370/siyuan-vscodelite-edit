@@ -80,6 +80,14 @@ div:not(.export-img) > .protyle-wysiwyg {
         position: absolute;
     }
 
+    /* 手机字体的 • 大小不一；只为首层绘制圆点，保留折叠和悬停的背景色 */
+    @media (forced-colors: none) {
+        body.vscmobile & > .list[data-subtype="u"] > .li[data-subtype="u"] > .protyle-action::after {
+            content: "";
+            background-image: radial-gradient(circle, currentcolor 0.14em, transparent calc(0.14em + 1px));
+        }
+    }
+
     %u1 {
         content: "•";
     }
